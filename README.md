@@ -9,7 +9,7 @@ I build small, useful products end to end: Chrome extensions, Shopify storefront
 | Project | What it does | Links |
 | --- | --- | --- |
 | **TokenPilot** | Chrome extension that counts tokens live on ChatGPT, Claude and Gemini, and moves a whole chat from one AI to another | [Website](https://token-pilot-web.vercel.app) · [Code](https://github.com/kushpatel-dev/TokenPilot) |
-| **IPO Lens** | Live tracker for Indian IPOs using public NSE/BSE filings, with no grey-market numbers | [Live site](https://ipo-lens-alpha.vercel.app/) |
+| **IPO Lens** | Every Indian Mainboard and SME IPO in real numbers: live subscription, demand score, allotment odds, calendar and track record | [Live site](https://ipo-lens-alpha.vercel.app/) |
 | **AI Support Bot** | Store chatbot that answers shoppers, hands over to a person, and reports on every store in one dashboard | [See it on my portfolio](https://kep-ebon.vercel.app/#work) |
 
 ### Toolbox
